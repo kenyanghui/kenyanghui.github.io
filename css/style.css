@@ -535,3 +535,34 @@ img { display:block; max-width:100%; }
   .flow-modules { grid-template-columns:repeat(2,minmax(0,1fr)); }
   .case-notes.flow-cases { grid-template-columns:1fr; }
 }
+
+/* ===== GUOSHI（国仕墨匠 · #case 内的重点产品位） ===== */
+.guoshi { display:grid; grid-template-columns:minmax(0,5fr) minmax(0,6fr); gap:40px; align-items:center; margin:6px 0 44px; padding:40px; border-radius:var(--r-lg); background:var(--ink); color:#fff; box-shadow:var(--shadow-lg); }
+.guoshi-brand { display:flex; align-items:center; gap:12px; font-size:14px; color:rgba(255,255,255,.72); }
+.guoshi-brand b { color:#fff; font-size:17px; margin-right:8px; letter-spacing:2px; }
+.guoshi-seal { display:inline-flex; align-items:center; justify-content:center; flex:none; width:36px; height:36px; border-radius:9px; background:linear-gradient(135deg,#d64545,#a61b1b); color:#fff; font-family:"Songti SC","STSong","Noto Serif CJK SC",serif; font-weight:700; font-size:22px; line-height:1; }
+.guoshi-company { margin:16px 0 0; font-size:13px; color:#F5C542; letter-spacing:1px; }
+.guoshi h3 { margin:10px 0 14px; font-size:30px; font-weight:800; line-height:1.25; letter-spacing:-.02em; text-wrap:balance; }
+.guoshi-lead { font-size:15px; line-height:1.75; color:rgba(255,255,255,.78); }
+.guoshi-points { list-style:none; margin:20px 0 26px; display:grid; gap:10px; }
+.guoshi-points li { position:relative; padding-left:22px; font-size:14px; line-height:1.65; color:rgba(255,255,255,.72); }
+.guoshi-points li::before { content:""; position:absolute; left:2px; top:.6em; width:8px; height:8px; border-radius:50%; background:var(--grad); }
+.guoshi-points b { display:block; color:#fff; font-size:15px; }
+.guoshi-actions { display:flex; flex-wrap:wrap; align-items:center; gap:12px 22px; }
+.guoshi-actions .btn { padding:12px 24px; font-size:15px; }
+.guoshi-actions a:not(.btn) { color:#7cc7ff; font-weight:600; font-size:14px; }
+.guoshi-actions a:not(.btn):hover { text-decoration:underline; }
+.guoshi-shots { display:grid; gap:18px; }
+.guoshi-shot { margin:0; }
+.guoshi-shot img { width:100%; height:auto; border-radius:14px; border:1px solid rgba(255,255,255,.14); box-shadow:0 24px 60px rgba(0,0,0,.45); }
+.guoshi-shot figcaption { margin-top:10px; text-align:center; font-size:12px; color:rgba(255,255,255,.5); }
+@media (max-width: 980px) {
+  .guoshi { grid-template-columns:1fr; padding:28px 22px; gap:28px; }
+  .guoshi h3 { font-size:26px; }
+}
+@media (max-width: 600px) {
+  .guoshi h3 br { display:none; }
+  .guoshi h3 { font-size:24px; }
+  .guoshi-shots { gap:14px; }
+  .guoshi-actions .btn { width:100%; justify-content:center; text-align:center; }
+}
